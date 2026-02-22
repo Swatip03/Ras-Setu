@@ -29,13 +29,13 @@ git init
 heroku create recipe-backend-yourname
 
 # Set environment variables
-heroku config:set MONGO_URI="YOUR_MONGODB_URI_HERE"
-heroku config:set JWT_SECRET="your-random-secret-key-here"
-heroku config:set FOODOSCOPE_BASE_URL="http://cosylab.iiitd.edu.in:6969"
-heroku config:set FOODOSCOPE_API_KEY="MEDVJoZ2hipmD2EH908Qn-iWtHRNTz8rYXB6XIlWDBrP5umX"
-heroku config:set FLAVORDB_BASE_URL="http://192.168.1.92:6969/flavordb"
-heroku config:set SPOONACULAR_API_KEY="674036ce5e864c3db9bc7765c6892dee"
-heroku config:set NODE_ENV="production"
+heroku config:set MONGO_URI=
+heroku config:set JWT_SECRET=
+heroku config:set FOODOSCOPE_BASE_URL=
+heroku config:set FOODOSCOPE_API_KEY=
+heroku config:set FLAVORDB_BASE_URL=
+heroku config:set SPOONACULAR_API_KEY=
+heroku config:set NODE_ENV=
 
 # Add and commit files
 git add .
