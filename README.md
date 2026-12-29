@@ -8,7 +8,7 @@
 
 ## 🎥 Demo Video
 
-[▶️ Watch the demo video](ADD_YOUR_GOOGLE_DRIVE_LINK_HERE)
+[▶️ Watch the demo video](https://drive.google.com/file/d/1SPA9UfUe5ImPSvVSVmt23SrGwsaXaAEw/view?usp=sharing)
 
 *The video was recorded during the hackathon and shows the app as it was built: signup, the Smart Kitchen input, and the recipe page.*
 
@@ -210,7 +210,3 @@ GEMINI_API_KEY=your-gemini-key
 - Personal health profiles, such as diabetic-friendly or calorie-tracked recipes
 
 ---
-
-## 📄 License
-
-MIT
